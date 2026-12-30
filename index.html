@@ -1,0 +1,24 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Larp Tela</title>
+<link rel="stylesheet" href="arquivos/estilo.css"><div class="fundo"></div>
+<main class="entrada" id="entrada"><h1>LARP<br>TELA</h1><p>Mostra a sua tela para a call e assiste à dos outros, tudo no mesmo lugar.</p>
+<form id="formNome"><input class="campo" id="nome" maxlength="32" required autocomplete="nickname" placeholder="Seu nome" aria-label="Seu nome"><button class="botao cheio">Entrar</button></form></main>
+<main class="entrada" id="chegando" hidden><h1>LARP<br>TELA</h1><p id="chegada" role="status"></p><button class="botao cheio" id="denovo" hidden>Tentar de novo</button></main>
+<main class="sala" id="sala" hidden>
+<header class="topo"><div class="marca"><small>ALKNOST</small>LARP</div><span class="gente" title="Pessoas na sala"><svg><use href="#gente"/></svg><span class="num" id="pessoas">1</span></span><span class="fotos" id="fotos"></span>
+<button class="botao cheio" id="transmitir"><svg><use href="#tela"/></svg>Transmitir</button></header>
+<div class="meio"><section class="palco" id="palco" aria-label="Transmissão">
+<canvas id="video" width="16" height="9" hidden></canvas>
+<div class="vazio" id="vazio"><h2>Ninguém está transmitindo</h2><p>Quando alguém começar, aparece aqui sozinho.</p></div>
+<div class="etiqueta" id="etiqueta" hidden><span class="vivo" id="vivo">AO VIVO</span><b id="quem"></b></div>
+<dl class="medidas num" id="medidas" hidden><dt>Imagem</dt><dd id="mImagem">-</dd><dt>Quadros</dt><dd id="mQuadros">-</dd><dt>Internet</dt><dd id="mInternet">-</dd><dt>Atraso</dt><dd id="mAtraso">-</dd></dl>
+<button class="botao cheio ligasom" id="ligaSom" hidden><svg><use href="#som"/></svg>Ligar o som</button>
+<div class="espera" id="espera" hidden><div class="gira"></div><span id="motivo"></span></div></section>
+<nav class="lista" id="lista" aria-label="Quem está ao vivo" hidden></nav></div>
+<footer class="baixo"><div class="som"><button class="botao icone" id="mudo" aria-label="Tirar o som" aria-pressed="false"><svg><use href="#som" id="iconeSom"/></svg></button><input type="range" id="volume" min="0" max="100" value="100" aria-label="Volume"></div>
+<div class="reacoes" id="reacoes" aria-label="Reagir"></div>
+<button class="botao icone" id="medir" aria-label="Mostrar qualidade e atraso" title="Qualidade e atraso" aria-pressed="false"><svg><use href="#grafico"/></svg></button>
+<button class="botao icone" id="cheia" aria-label="Tela cheia" title="Tela cheia"><svg><use href="#cheio"/></svg></button></footer></main>
+<svg hidden><symbol id="gente" viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-4 3-6 7-6s7 2 7 6M16 4a4 4 0 0 1 0 8M22 21c0-3-1-5-4-6"/></symbol><symbol id="tela" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 14V8m-3 3 3-3 3 3"/></symbol>
+<symbol id="som" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9zM17 9a4 4 0 0 1 0 6M19.5 6a8 8 0 0 1 0 12"/></symbol><symbol id="semsom" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9zM17 9l5 6M22 9l-5 6"/></symbol>
+<symbol id="grafico" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></symbol><symbol id="cheio" viewBox="0 0 24 24"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></symbol></svg>
+<script type="module" src="arquivos/assistir.js"></script></html>
